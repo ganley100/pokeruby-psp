@@ -1,0 +1,6 @@
+/build/
+/gpsp/
+/out/
+*.PBP
+*.elf
+*.prx
